@@ -32,7 +32,9 @@
         "extends": [
             ":semanticCommitType(fix)"
         ],
-        "commitMessageSuffix": "[SECURITY]"
+        "commitMessageSuffix": "[SECURITY]",
+        "prConcurrentLimit": 5,
+        "vulnerabilityFixStrategy": "highest"
     },
     "packageRules": [
         {
