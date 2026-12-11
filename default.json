@@ -16,7 +16,6 @@
     "prHourlyLimit": 4,
     "prConcurrentLimit": 10,
     "minimumReleaseAge": "3 days",
-    "stabilityDays": 3,
     "prCreation": "immediate",
     "platformAutomerge": true,
     "vulnerabilityAlerts": {
@@ -39,21 +38,21 @@
             "groupName": "style tools",
             "matchPackageNames": [
                 "stylelint",
-                "stylelint-.*",
+                "stylelint-*",
+                "@stylelint/**",
                 "@ronilaukkarinen/stylelint-a11y",
                 "postcss",
-                "postcss-loader",
+                "postcss-*",
+                "@postcss/**",
                 "sass",
+                "sass-*",
                 "node-sass",
-                "sass-loader",
-                "@sass/*",
+                "@sass/**",
                 "less",
-                "less-loader",
+                "less-*",
                 "stylus",
-                "stylus-loader"
+                "stylus-*"
             ],
-            "matchPackagePatterns": ["^stylelint", "^postcss-.*", "^sass-.*", "^less-.*", "^stylus-.*"],
-            "matchPackagePrefixes": ["@postcss/"],
             "extends": [":semanticCommitType(style)"],
             "automerge": true,
             "automergeType": "pr",
@@ -62,14 +61,14 @@
         },
         {
             "groupName": "textlint",
-            "matchPackageNames": ["textlint", "textlint-.*", "@textlint/.*", "^textlint$", "^textlint-scripts", "^textlint-tester"],
+            "matchPackageNames": ["textlint", "textlint-*", "@textlint/**", "@textlint-rule/**"],
             "extends": [":semanticCommitType(style)"],
             "labels": ["textlint"]
         },
         {
             "groupName": "semantic-release",
-            "matchPackagePrefixes": ["semantic-release", "@semantic-release/.*", "conventional-changelog-conventionalcommits"],
-            "extends": [":semanticCommitType(chore)"]
+            "extends": [":semanticCommitType(chore)"],
+            "matchPackageNames": ["semantic-release", "semantic-release-*", "@semantic-release/**", "conventional-changelog-conventionalcommits"]
         },
         {
             "groupName": "ts-node",
@@ -78,27 +77,37 @@
         },
         {
             "groupName": "vitest",
-            "matchPackageNames": ["@vitest/coverage-c8", "@vitest/ui", "vitest", "c8"],
+            "matchPackageNames": ["vitest", "@vitest/**", "c8"],
             "extends": [":semanticCommitType(chore)"]
         },
         {
             "groupName": "secretlint",
-            "matchPackageNames": ["^secretlint", "^@secretlint/.*"],
+            "matchPackageNames": ["secretlint", "@secretlint/**"],
             "extends": [":semanticCommitType(chore)"]
         },
         {
             "groupName": "ESLint",
-            "matchPackagePrefixes": ["eslint"],
-            "matchPackagePatterns": ["^eslint", "^@typescript-eslint/.*", "^eslint-plugin-.*"],
             "extends": [":semanticCommitType(style)"],
             "automerge": true,
             "automergeType": "pr",
             "schedule": ["after 1am and before 5am every weekend"],
-            "labels": ["eslint"]
+            "labels": ["eslint"],
+            "matchPackageNames": [
+                "eslint",
+                "eslint-*",
+                "@eslint/**",
+                "@eslint-community/**",
+                "typescript-eslint",
+                "@typescript-eslint/**",
+                "@*/eslint-plugin",
+                "@*/eslint-plugin-*",
+                "@*/eslint-config",
+                "@*/eslint-config-*"
+            ]
         },
         {
             "groupName": "prettier",
-            "matchPackageNames": ["prettier", "prettier-.*"],
+            "matchPackageNames": ["prettier", "prettier-plugin-*", "@prettier/**"],
             "extends": [":semanticCommitType(style)"],
             "automerge": true,
             "automergeType": "pr",
@@ -113,11 +122,10 @@
         {
             "groupName": "type dependencies",
             "groupSlug": "types",
-            "matchPackagePrefixes": ["@types/"],
-            "packageNames": ["type-coverage", "type-fest", "typescript"],
-            "extends": [":semanticCommitType(ci)"],
+            "extends": [":semanticCommitType(chore)"],
             "automerge": true,
-            "schedule": ["after 1am and before 5am every weekend"]
+            "schedule": ["after 1am and before 5am every weekend"],
+            "matchPackageNames": ["@types/**", "type-coverage", "type-fest", "typescript"]
         },
         {
             "groupName": "renovate",
@@ -127,7 +135,7 @@
         },
         {
             "groupName": "typedoc",
-            "matchPackageNames": ["typedoc", "typedoc-plugin-.*", "@typedoc/.*"],
+            "matchPackageNames": ["typedoc", "typedoc-plugin-*", "typedoc-theme-*", "@typedoc/**"],
             "extends": [":semanticCommitType(docs)"],
             "automerge": true,
             "automergeType": "pr",
@@ -135,8 +143,7 @@
         },
         {
             "groupName": "vite",
-            "matchPackageNames": ["vite", "vite-plugin-.*"],
-            "matchPackagePatterns": ["^@vitejs/.*"],
+            "matchPackageNames": ["vite", "vite-plugin-*", "@vitejs/**"],
             "extends": [":semanticCommitType(build)"],
             "automerge": true,
             "automergeType": "pr",
@@ -144,8 +151,7 @@
         },
         {
             "groupName": "rollup",
-            "matchPackageNames": ["rollup"],
-            "matchPackagePatterns": ["^rollup-plugin-.*", "^@rollup/.*"],
+            "matchPackageNames": ["rollup", "rollup-plugin-*", "@rollup/**"],
             "extends": [":semanticCommitType(build)"],
             "automerge": true,
             "automergeType": "pr",
@@ -153,14 +159,21 @@
         },
         {
             "groupName": "visulima",
-            "matchPackagePrefixes": ["@visulima/"],
             "extends": [":semanticCommitType(chore)"],
             "automerge": true,
             "automergeType": "pr",
+            "schedule": ["after 1am and before 5am every weekend"],
+            "matchPackageNames": ["@visulima/**"]
+        },
+        {
+            "description": "anolilab's shared configs and release presets in one PR. It comes after the ESLint group so @anolilab/eslint-config lands here with its siblings.",
+            "groupName": "anolilab",
+            "matchPackageNames": ["@anolilab/**"],
+            "extends": [":semanticCommitType(chore)"],
             "schedule": ["after 1am and before 5am every weekend"]
         },
         {
-            "description": "Node.js: keep every pinned version on an LTS line. Node only promotes even-numbered majors to LTS, so odd majors are never proposed \u2014 a matrix leg deliberately testing a current release stays where it is rather than being dragged onto it.",
+            "description": "Node.js: keep every pinned version on an LTS line. Node only promotes even-numbered majors to LTS, so odd majors are never proposed — a matrix leg deliberately testing a current release stays where it is rather than being dragged onto it.",
             "matchDatasources": ["node-version"],
             "allowedVersions": "/^(?:\\d*[02468])\\./",
             "groupName": "node",
@@ -182,7 +195,7 @@
     ],
     "npm": {
         "labels": ["c: dependencies"],
-        "extends": [":noUnscheduledUpdates", ":separatePatchReleases", "npm:unpublishSafe", "helpers:disableTypesNodeMajor", ":semanticCommitType(chore)"],
+        "extends": [":noUnscheduledUpdates", ":separatePatchReleases", "security:minimumReleaseAgeNpm", "helpers:disableTypesNodeMajor", ":semanticCommitType(chore)"],
         "rangeStrategy": "bump",
         "automergeType": "pr",
         "major": {
