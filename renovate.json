@@ -1,4 +1,12 @@
 {
     "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-    "extends": ["local>anolilab/renovate-config"]
+    "extends": ["local>anolilab/renovate-config"],
+    "packageRules": [
+        {
+            "description": "The minimatch overrides that lift old glob lines (6, 7, 8) stay below 11: those globs throw on minimatch 11, which changed the pattern set they read. The advisories this blocks are listed in auditConfig.ignoreGhsas.",
+            "matchDepTypes": ["pnpm-workspace.overrides"],
+            "matchPackageNames": ["minimatch"],
+            "allowedVersions": "<11"
+        }
+    ]
 }
