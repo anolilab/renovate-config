@@ -43,7 +43,7 @@ Go to https://github.com/apps/renovate, ask a GitHub admin of the organisation i
 - Support GitHub-Actions updates with hash version
 - Support Docker ecosystem
 - Defined package groups like TypeScript, Prettier, Linters, TypeDoc, Sass, Less, Stylus, PostCSS, Vite, Rollup, Visulima, Vitest
-- Enhanced security with vulnerability alerts and auto-merge for security updates
+- Enhanced security with vulnerability alerts and auto-merge for security updates, at most 5 open at once, each proposing the newest release
 - Smart rate limiting (4 PRs per hour, 10 concurrent PRs)
 - Package stability checks with 3-day waiting period
 - Automated maintenance with weekly lock file updates
