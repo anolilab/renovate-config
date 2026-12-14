@@ -195,7 +195,7 @@
     ],
     "npm": {
         "labels": ["c: dependencies"],
-        "extends": [":noUnscheduledUpdates", ":separatePatchReleases", "security:minimumReleaseAgeNpm", "helpers:disableTypesNodeMajor", ":semanticCommitType(chore)"],
+        "extends": [":noUnscheduledUpdates", "security:minimumReleaseAgeNpm", "helpers:disableTypesNodeMajor", ":semanticCommitType(chore)"],
         "rangeStrategy": "bump",
         "automergeType": "pr",
         "major": {
