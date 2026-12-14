@@ -1,3 +1,37 @@
+## [26.1.0](https://github.com/anolilab/renovate-config/compare/v26.0.9...v26.1.0) (2026-12-14)
+
+### Features
+
+* limit open vulnerability PRs and fix package grouping ([#546](https://github.com/anolilab/renovate-config/issues/546)) ([baa9984](https://github.com/anolilab/renovate-config/commit/baa9984d49e42c4a7fb81a33cd0f861b352a90ef)), closes [#547](https://github.com/anolilab/renovate-config/issues/547)
+* propose one update per package instead of separate patch PRs ([#549](https://github.com/anolilab/renovate-config/issues/549)) ([55ba870](https://github.com/anolilab/renovate-config/commit/55ba87046d8ca92c3804126e84bd1096fe1c585e))
+
+### Bug Fixes
+
+* **deps:** drop the old glob copies and move minimatch to 11 ([#554](https://github.com/anolilab/renovate-config/issues/554)) ([00f8079](https://github.com/anolilab/renovate-config/commit/00f8079a5c9401cd32b8dc78fc31429f277a3163))
+* **deps:** keep conventional-changelog-conventionalcommits on 9 for the release notes ([#560](https://github.com/anolilab/renovate-config/issues/560)) ([220c236](https://github.com/anolilab/renovate-config/commit/220c23617d1ab6a92dab27fe931e9c31fb8fdf96))
+* **deps:** update dependency @opentelemetry/core@<2.8.0 to >=2.12.1 ([#545](https://github.com/anolilab/renovate-config/issues/545)) ([85540be](https://github.com/anolilab/renovate-config/commit/85540be76577b9f31a350ca418f82a6bb8345160))
+* **deps:** update dependency prettier to v3.10.2 ([#553](https://github.com/anolilab/renovate-config/issues/553)) ([eceb37b](https://github.com/anolilab/renovate-config/commit/eceb37baecb4480126136d3fc38e7338f7045a52))
+* **deps:** update dependency renovate to v45.26.1 ([#550](https://github.com/anolilab/renovate-config/issues/550)) ([e1cf4ac](https://github.com/anolilab/renovate-config/commit/e1cf4ac97b696741588e0b527932fb99818f885f))
+* **deps:** update github-actions ([#551](https://github.com/anolilab/renovate-config/issues/551)) ([24e1653](https://github.com/anolilab/renovate-config/commit/24e1653e782c9b9408ddddb8b5cf28bad881638d))
+* **deps:** update minor updates ([#465](https://github.com/anolilab/renovate-config/issues/465)) ([4d74fd3](https://github.com/anolilab/renovate-config/commit/4d74fd3e70b7ea6afe3189ffd21f6f801fe63903))
+* **deps:** update minor updates ([#555](https://github.com/anolilab/renovate-config/issues/555)) ([1b1adb2](https://github.com/anolilab/renovate-config/commit/1b1adb2f9899908873ae3540e638804033ee0d3a))
+* **deps:** update patch updates ([#552](https://github.com/anolilab/renovate-config/issues/552)) ([a99b12f](https://github.com/anolilab/renovate-config/commit/a99b12fa9951133fe5fde9ff541f96827ef442a7))
+* **deps:** update renovate ([#556](https://github.com/anolilab/renovate-config/issues/556)) ([2f745b1](https://github.com/anolilab/renovate-config/commit/2f745b150bb17a62fd0560070c2d5da4b5dfceca))
+
+### Documentation
+
+* fix the textlint findings in the README ([#548](https://github.com/anolilab/renovate-config/issues/548)) ([a31a25f](https://github.com/anolilab/renovate-config/commit/a31a25fbaa69db6e90d1cdb90f93f93e74e9ade4))
+
+### Miscellaneous Chores
+
+* **deps:** update dependency @opentelemetry/core@<2.8.0 to v3 ([#520](https://github.com/anolilab/renovate-config/issues/520)) ([5ecdfb5](https://github.com/anolilab/renovate-config/commit/5ecdfb54ede69d34df5ee28a5bb88e8cf01790b6))
+* **deps:** update dependency path-to-regexp@>=8.0.0 <8.4.0 to v9 ([#523](https://github.com/anolilab/renovate-config/issues/523)) ([d244c56](https://github.com/anolilab/renovate-config/commit/d244c56db4d76c51e5dfb2d9ac79821a91a220a2))
+* **deps:** update dependency undici@>=6.23.0 <6.27.0 to v8 ([#510](https://github.com/anolilab/renovate-config/issues/510)) ([1576467](https://github.com/anolilab/renovate-config/commit/1576467c207acacd20ea0adf956641e4cf6cdce3))
+
+### Continuous Integration
+
+* update step/setup so the node_modules cache restores again ([#559](https://github.com/anolilab/renovate-config/issues/559)) ([bc2259e](https://github.com/anolilab/renovate-config/commit/bc2259e322b3608704d5fbec33f9095bc8dd6c7c)), closes [anolilab/workflows#580](https://github.com/anolilab/workflows/issues/580)
+
 ## [26.0.9](https://github.com/anolilab/renovate-config/compare/v26.0.8...v26.0.9) (2026-10-30)
 
 ### Bug Fixes
