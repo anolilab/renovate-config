@@ -1,3 +1,15 @@
+## [27.0.0](https://github.com/anolilab/renovate-config/compare/v26.1.0...v27.0.0) (2026-12-14)
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** updated dependencies to major versions
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+
+### Miscellaneous Chores
+
+* **deps:** update dependency @simple-git/argv-parser@<2.0.1 to v3 ([#557](https://github.com/anolilab/renovate-config/issues/557)) ([23c0b25](https://github.com/anolilab/renovate-config/commit/23c0b25ee33a2600026cf325beb8261838ac30f2))
+
 ## [26.1.0](https://github.com/anolilab/renovate-config/compare/v26.0.9...v26.1.0) (2026-12-14)
 
 ### Features
