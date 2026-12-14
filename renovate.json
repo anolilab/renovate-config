@@ -1,4 +1,11 @@
 {
     "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-    "extends": ["local>anolilab/renovate-config"]
+    "extends": ["local>anolilab/renovate-config"],
+    "packageRules": [
+        {
+            "description": "semantic-release 25 writes release notes with conventional-changelog-writer 8, and conventional-changelog-conventionalcommits 10 needs writer 9. Hold it on 9 until semantic-release moves to 26, which needs Node 26.13.",
+            "matchPackageNames": ["conventional-changelog-conventionalcommits"],
+            "allowedVersions": "<10"
+        }
+    ]
 }
