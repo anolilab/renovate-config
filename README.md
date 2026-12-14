@@ -2,7 +2,7 @@
 
 <h1>Shared Renovate Config</h1>
 
-Shared config for the [renovate service](https://renovatebot.com).
+Shared config for the [renovate service](https://docs.renovatebot.com/).
 
 [![license-image]][license-url]
 
@@ -37,9 +37,9 @@ Go to https://github.com/apps/renovate, ask a GitHub admin of the organisation i
 
 #### Features
 
-- Use Europe/Berlin timezone by default
+- Use the `Europe/Berlin` timezone by default
 - Auto merge patch and minor version, if they pass tests
-- Support npm/Node.js ecosystem
+- Support the npm and Node.js ecosystem
 - Support GitHub-Actions updates with hash version
 - Support Docker ecosystem
 - Defined package groups like TypeScript, Prettier, Linters, TypeDoc, Sass, Less, Stylus, PostCSS, Vite, Rollup, Visulima, Vitest
@@ -54,7 +54,7 @@ Go to https://github.com/apps/renovate, ask a GitHub admin of the organisation i
   - Build tools (Vite, Rollup): `build(deps-dev)`
   - Style tools (ESLint, Prettier): `style(deps-dev)`
   - Documentation tools (TypeDoc): `docs(deps-dev)`
-  - CI/CD (GitHub Actions): `ci(deps)`
+  - CI (GitHub Actions): `ci(deps)`
   - Docker: `build(deps)`
   - Regular dependencies: `chore(deps)` or `fix(deps)` for non-major updates
 - Intelligent auto-merge rules for different package types
@@ -62,14 +62,14 @@ Go to https://github.com/apps/renovate, ask a GitHub admin of the organisation i
 
 ## References
 
-- [Renovate Docs](https://renovatebot.com/docs/)
-- [Configuration Options \| Renovate Docs](https://renovatebot.com/docs/configuration-options/)
-- [Default Presets \| Renovate Docs](https://renovatebot.com/docs/presets-default/)
+- [Renovate Docs](https://docs.renovatebot.com/)
+- [Configuration Options \| Renovate Docs](https://docs.renovatebot.com/configuration-options/)
+- [Default Presets \| Renovate Docs](https://docs.renovatebot.com/presets-default/)
 
 ## Useful links
 
 * [How Renovate find/create/update PRs](https://docs.renovatebot.com/key-concepts/pull-requests/)  
-  TL;DR: Renovatebot checks branch names and PR titles. If PR is not found to match the branch - Renovatebot will create a new PR.  
+  In short, Renovate checks branch names and PR titles. If no PR matches the branch, Renovate creates a new PR.  
   To recreate a closed PR, rename the closed PR.
 
 ### Renovate App and presets configuration
@@ -86,11 +86,11 @@ Go to https://github.com/apps/renovate, ask a GitHub admin of the organisation i
 * [Renovate App on GitHub Secrets Encryption](https://docs.renovatebot.com/getting-started/private-packages/#mend-renovate-hosted-app-encryption)
 
 * [Known limitations](https://docs.renovatebot.com/known-limitations/)  
-  Example: GitHub hosted app Mend checks each active repository roughly every three hours, if no activity has been seen before then (merged PRs, etc).
+  Example: GitHub hosted app Mend checks each active repository about every three hours, if nothing has triggered a run before then (merged PRs, etc).
 
   * [No rebasing if you have made edits](https://docs.renovatebot.com/updating-rebasing/#no-rebasing-if-you-have-made-edits) (conflicting with pre-commit auto-fixes)
 
-* [onboardingConfigFileName](https://docs.renovatebot.com/self-hosted-configuration/#onboardingconfigfilename) (self-hosted only).  
+* [onboardingConfigFileName](https://docs.renovatebot.com/self-hosted-configuration/#onboardingconfigfilename) (self-hosted Renovate).  
   Useful to change onboarding Renovate config file location.
 
 * [Docker Registries authentication](https://docs.renovatebot.com/docker/#registry-authentication)
@@ -110,7 +110,7 @@ Go to https://github.com/apps/renovate, ask a GitHub admin of the organisation i
 * [Separate `patch` and `minor` releases of dependencies into separate PRs](https://docs.renovatebot.com/presets-default/#separatepatchreleases).  
   More details [here](https://docs.renovatebot.com/faq/#separate-patch-releases-from-minor-releases)
 * [Group all packages starting with `abc` together in one PR](https://docs.renovatebot.com/faq/#group-all-packages-starting-with-abc-together-in-one-pr)
-* [:pinVersions](https://docs.renovatebot.com/presets-default/#pinversions) - maintain a single version only and not SemVer ranges
+* [:pinVersions](https://docs.renovatebot.com/presets-default/#pinversions) - pin exact versions instead of SemVer ranges
 * [:rebaseStalePrs](https://docs.renovatebot.com/presets-default/#rebasestaleprs) - Rebase existing PRs any time the base branch has been updated.
 * [Update package/GHA references in Markdown files](https://github.com/renovatebot/.github/blob/d9b3c1914f4bf9dbecc6456610ca89530260572f/default.json#L121-L140)
 
@@ -135,7 +135,7 @@ Credits
 License
 -------------
 
-The anolilab renovate-config is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT)
+The anolilab renovate-config is open-sourced software licensed under the [MIT license](https://opensource.org/license/MIT)
 
 
 [license-image]: https://img.shields.io/npm/l/@anolilab/package-json-utils?color=blueviolet&style=for-the-badge
