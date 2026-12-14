@@ -6,6 +6,12 @@
             "description": "semantic-release 25 writes release notes with conventional-changelog-writer 8, and conventional-changelog-conventionalcommits 10 needs writer 9. Hold it on 9 until semantic-release moves to 26, which needs Node 26.13.",
             "matchPackageNames": ["conventional-changelog-conventionalcommits"],
             "allowedVersions": "<10"
+        },
+        {
+            "description": "The cross-spawn@7 override keeps CommonJS callers (@yarnpkg/core and @yarnpkg/shell inside renovate, audit-ci) on 7. cross-spawn 8 is ESM-only, and require('cross-spawn') returns a namespace whose spawn() and spawn.sync() are not functions.",
+            "matchDepTypes": ["pnpm-workspace.overrides"],
+            "matchPackageNames": ["cross-spawn"],
+            "allowedVersions": "<8"
         }
     ]
 }
