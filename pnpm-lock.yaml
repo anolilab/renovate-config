@@ -23,8 +23,8 @@ catalogs:
       specifier: ^4.1.0
       version: 4.1.0
     renovate:
-      specifier: 45.26.0
-      version: 45.26.0
+      specifier: 45.26.1
+      version: 45.26.1
     sort-package-json:
       specifier: 4.1.0
       version: 4.1.0
@@ -194,7 +194,7 @@ importers:
         version: 3.10.2
       renovate:
         specifier: catalog:dev
-        version: 45.26.0(supports-color@9.4.0)(typanion@3.14.0)
+        version: 45.26.1(supports-color@9.4.0)(typanion@3.14.0)
       secretlint:
         specifier: catalog:lint
         version: 13.1.0(supports-color@9.4.0)
@@ -4639,11 +4639,6 @@ packages:
     resolution: {integrity: sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==}
     engines: {node: '>= 0.8.0'}
 
-  prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
-    engines: {node: '>=14'}
-    hasBin: true
-
   prettier@3.10.2:
     resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
@@ -4871,8 +4866,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.26.0:
-    resolution: {integrity: sha512-oNQoblX3q5eECRRqlhJnOCVRNaSuipcyqwlC6505K+W5wGwptkU7aK5vElAmvugfXArSh8i11OUjyWApKnm8wQ==}
+  renovate@45.26.1:
+    resolution: {integrity: sha512-K+hAUvRNHnK2uO8HmibsInaaUelQ5Hjpj+XEC4KHwRNFS1MuuWKoRow+goZKYXGiWIuS6taM39hr8+WeLCYkfw==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -11614,8 +11609,6 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
-  prettier@3.10.1: {}
-
   prettier@3.10.2: {}
 
   pretty-ms@9.3.1:
@@ -11975,7 +11968,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.26.0(supports-color@9.4.0)(typanion@3.14.0):
+  renovate@45.26.1(supports-color@9.4.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1176.0
       '@aws-sdk/client-ec2': 3.1176.0
@@ -12074,7 +12067,7 @@ snapshots:
       p-queue: 10.0.0
       p-throttle: 8.1.1
       parse-link-header: 2.0.0
-      prettier: 3.10.1
+      prettier: 3.10.2
       protobufjs: 8.8.1
       punycode: 2.3.1
       remark: 15.0.1(supports-color@9.4.0)
