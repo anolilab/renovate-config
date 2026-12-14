@@ -1,3 +1,13 @@
+## [27.0.1](https://github.com/anolilab/renovate-config/compare/v27.0.0...v27.0.1) (2026-12-14)
+
+### Bug Fixes
+
+* mark only runtime and peer dependency majors as breaking changes ([#562](https://github.com/anolilab/renovate-config/issues/562)) ([c3bf03a](https://github.com/anolilab/renovate-config/commit/c3bf03a9d44b63d58e6375e2fa2334ff0524ee92))
+
+### Miscellaneous Chores
+
+* **renovate:** keep the cross-spawn@7 override on 7 ([#561](https://github.com/anolilab/renovate-config/issues/561)) ([3a85a7d](https://github.com/anolilab/renovate-config/commit/3a85a7d43f5e916b87e783d2a3d22c8ec87a9936))
+
 ## [27.0.0](https://github.com/anolilab/renovate-config/compare/v26.1.0...v27.0.0) (2026-12-14)
 
 ### ⚠ BREAKING CHANGES
