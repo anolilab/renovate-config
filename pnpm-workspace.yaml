@@ -8,7 +8,7 @@ catalogs:
     audit-ci: ^7.1.1
     conventional-changelog-conventionalcommits: 10.4.1
     is-ci: ^4.1.0
-    renovate: 45.26.0
+    renovate: 45.26.1
     sort-package-json: 4.1.0
   lint:
     '@anolilab/commitlint-config': 11.0.0
