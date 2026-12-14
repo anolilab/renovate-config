@@ -57,8 +57,8 @@ catalogs:
       specifier: ^17.7.0
       version: 17.7.0
     prettier:
-      specifier: 3.9.10
-      version: 3.9.10
+      specifier: 3.10.2
+      version: 3.10.2
     secretlint:
       specifier: 13.1.0
       version: 13.1.0
@@ -155,10 +155,10 @@ importers:
         version: 11.0.0(@commitlint/cli@21.3.0(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.3))(@types/node@26.6.5)(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.3)
       '@anolilab/lint-staged-config':
         specifier: catalog:lint
-        version: 14.0.0(@visulima/yaml@2.0.0)(husky@9.1.7)(json5@2.2.3)(lint-staged@17.7.0)(prettier@3.9.10)(secretlint@13.1.0(supports-color@9.4.0))
+        version: 14.0.0(@visulima/yaml@2.0.0)(husky@9.1.7)(json5@2.2.3)(lint-staged@17.7.0)(prettier@3.10.2)(secretlint@13.1.0(supports-color@9.4.0))
       '@anolilab/prettier-config':
         specifier: catalog:lint
-        version: 11.0.0(prettier@3.9.10)
+        version: 11.0.0(prettier@3.10.2)
       '@anolilab/semantic-release-preset':
         specifier: catalog:cli
         version: 13.4.40(@semantic-release/npm@13.2.0(semantic-release@25.0.9(supports-color@9.4.0)))(@visulima/yaml@2.0.0)(json5@2.2.3)(semantic-release@25.0.9(supports-color@9.4.0))(supports-color@9.4.0)
@@ -191,7 +191,7 @@ importers:
         version: 17.7.0
       prettier:
         specifier: catalog:lint
-        version: 3.9.10
+        version: 3.10.2
       renovate:
         specifier: catalog:dev
         version: 45.26.0(supports-color@9.4.0)(typanion@3.14.0)
@@ -4644,8 +4644,8 @@ packages:
     engines: {node: '>=14'}
     hasBin: true
 
-  prettier@3.9.10:
-    resolution: {integrity: sha512-skGHTH1Yb9QvaTC4hWnRTzEYtCpApF0UMBPz+t/0ZPzP8ihefo/btKd+QA7pUE0fEwA1SbS/NmhyEcstdXOIdA==}
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -6037,7 +6037,7 @@ snapshots:
       - conventional-commits-parser
       - typescript
 
-  '@anolilab/lint-staged-config@14.0.0(@visulima/yaml@2.0.0)(husky@9.1.7)(json5@2.2.3)(lint-staged@17.7.0)(prettier@3.9.10)(secretlint@13.1.0(supports-color@9.4.0))':
+  '@anolilab/lint-staged-config@14.0.0(@visulima/yaml@2.0.0)(husky@9.1.7)(json5@2.2.3)(lint-staged@17.7.0)(prettier@3.10.2)(secretlint@13.1.0(supports-color@9.4.0))':
     dependencies:
       '@visulima/fs': 7.0.0(@visulima/yaml@2.0.0)(json5@2.2.3)
       '@visulima/package': 6.0.3
@@ -6046,7 +6046,7 @@ snapshots:
       type-fest: 5.10.0
     optionalDependencies:
       lint-staged: 17.7.0
-      prettier: 3.9.10
+      prettier: 3.10.2
       secretlint: 13.1.0(supports-color@9.4.0)
     transitivePeerDependencies:
       - '@visulima/yaml'
@@ -6055,9 +6055,9 @@ snapshots:
       - jsonc-parser
       - smol-toml
 
-  '@anolilab/prettier-config@11.0.0(prettier@3.9.10)':
+  '@anolilab/prettier-config@11.0.0(prettier@3.10.2)':
     dependencies:
-      prettier: 3.9.10
+      prettier: 3.10.2
 
   '@anolilab/semantic-release-clean-package-json@5.5.29(@visulima/yaml@2.0.0)(json5@2.2.3)':
     dependencies:
@@ -11616,7 +11616,7 @@ snapshots:
 
   prettier@3.10.1: {}
 
-  prettier@3.9.10: {}
+  prettier@3.10.2: {}
 
   pretty-ms@9.3.1:
     dependencies:
