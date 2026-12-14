@@ -191,6 +191,13 @@
             "matchPackageNames": ["node"],
             "matchManagers": ["npm"],
             "enabled": false
+        },
+        {
+            "description": "Mark a major update as a breaking change only when it ships to users: a runtime or peer dependency. A major dev dependency, override or catalog entry does not change what a release contains, so it must not make semantic-release cut a major.",
+            "matchManagers": ["npm"],
+            "matchUpdateTypes": ["major"],
+            "matchDepTypes": ["dependencies", "peerDependencies"],
+            "commitBody": "BREAKING CHANGE: updated dependencies to major versions"
         }
     ],
     "npm": {
@@ -200,8 +207,7 @@
         "automergeType": "pr",
         "major": {
             "automerge": false,
-            "extends": [":semanticCommitType(feat)"],
-            "commitBody": "BREAKING CHANGE: updated dependencies to major versions"
+            "extends": [":semanticCommitType(feat)"]
         },
         "minor": {
             "automerge": true,
