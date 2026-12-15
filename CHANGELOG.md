@@ -1,3 +1,13 @@
+## [27.0.2](https://github.com/anolilab/renovate-config/compare/v27.0.1...v27.0.2) (2026-12-15)
+
+### Bug Fixes
+
+* **deps:** update dependency renovate to v45.30.3 ([#567](https://github.com/anolilab/renovate-config/issues/567)) ([0c565f0](https://github.com/anolilab/renovate-config/commit/0c565f0bdca0251d4ccecff7a34d08eded137325))
+
+### Miscellaneous Chores
+
+* **deps:** update dependency renovate@>=32.124.0 <42.68.5 to v45 ([#570](https://github.com/anolilab/renovate-config/issues/570)) ([6868a37](https://github.com/anolilab/renovate-config/commit/6868a373d5aa5358595868bb99710232c313964d))
+
 ## [27.0.1](https://github.com/anolilab/renovate-config/compare/v27.0.0...v27.0.1) (2026-12-14)
 
 ### Bug Fixes
