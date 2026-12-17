@@ -23,8 +23,8 @@ catalogs:
       specifier: ^4.1.0
       version: 4.1.0
     renovate:
-      specifier: 45.30.3
-      version: 45.30.3
+      specifier: 45.34.0
+      version: 45.34.0
     sort-package-json:
       specifier: 4.1.0
       version: 4.1.0
@@ -119,7 +119,7 @@ overrides:
   protobufjs@>=8.0.0 <=8.0.1: '>=8.8.1'
   protobufjs@>=8.2.0 <=8.5.0: '>=8.8.1'
   qs@<6.16.0: '>=6.17.2'
-  renovate@>=32.124.0 <42.68.5: '>=45.30.3'
+  renovate@>=32.124.0 <42.68.5: '>=45.34.0'
   shell-quote@<1.11.0: '>=1.12.0'
   simple-git@<4.0.1: '>=4.3.0'
   tmp@<0.2.6: '>=0.2.7'
@@ -199,7 +199,7 @@ importers:
         version: 3.10.2
       renovate:
         specifier: catalog:dev
-        version: 45.30.3(supports-color@9.4.0)(typanion@3.14.0)
+        version: 45.34.0(supports-color@9.4.0)(typanion@3.14.0)
       secretlint:
         specifier: catalog:lint
         version: 13.1.0(supports-color@9.4.0)
@@ -574,8 +574,8 @@ packages:
     resolution: {integrity: sha512-3tg5Ea8vNvA1a1oBoyTcRXNJwVWZec9LBxud8XYmljNeYtya2ZToaGUyFlAfctiHIHDmf1Ijq5F8zXmnEY9r2w==}
     engines: {node: '>=22.12.0'}
 
-  '@containerbase/base@15.1.22':
-    resolution: {integrity: sha512-y3E3PWH+Az+QgoFS9yGDIzIXie2ciBCzezVyqgg1uic3r9GVxpkpqhGVA+9NMs5wL85MsEXw4sln6byZVphogg==}
+  '@containerbase/base@15.1.23':
+    resolution: {integrity: sha512-Zt8Aih+l1h+/qpcAwmwiPk8Bhyd4jpLm9xaMzCRw+jBQnkhhBODbm95WQfSlmfuBCMuJdnX/0ldwwhlBPpjB0A==}
     engines: {node: '>=24.10.0'}
     peerDependencies:
       zod: ^4.0.0
@@ -583,8 +583,8 @@ packages:
       zod:
         optional: true
 
-  '@containerbase/base@15.1.23':
-    resolution: {integrity: sha512-Zt8Aih+l1h+/qpcAwmwiPk8Bhyd4jpLm9xaMzCRw+jBQnkhhBODbm95WQfSlmfuBCMuJdnX/0ldwwhlBPpjB0A==}
+  '@containerbase/base@15.1.32':
+    resolution: {integrity: sha512-uiWgcFaczkAW2PBgZ5xYklwYKPW/DrVs73ARY69IuMPEasfx1ubXqs//bfPg6ss/bLPFjDDpkCzB8COHZiT77Q==}
     engines: {node: '>=24.10.0'}
     peerDependencies:
       zod: ^4.0.0
@@ -973,8 +973,8 @@ packages:
       '@opentelemetry/api':
         optional: true
 
-  '@renovatebot/base-image@14.9.5':
-    resolution: {integrity: sha512-YooyO+DMRmeA8QV4fcNhc1OoNRU5k0i2TTcuCzcmytJsvBZeEMOaeLRqp19XppFhFTDKvYiCAo5I/iJdaMGczg==}
+  '@renovatebot/base-image@14.12.0':
+    resolution: {integrity: sha512-6HC18bmURp1PHbeYtoRhwN/GnefRftKZcmFEhTCawNXjZ54lWONkMm1vdCwJFmb+aQUPRX3t56EKgR3bjuXo1A==}
     engines: {node: '>=24.10.0'}
     peerDependencies:
       zod: ^4.0.0
@@ -1105,8 +1105,8 @@ packages:
   '@simple-git/args-pathspec@1.0.4':
     resolution: {integrity: sha512-EtMX6XjRWSastG2SdkmSQByPtJ9dx/NIjnHbpQPCYt62j4RmSx5rgLTGpw0YCjF5h191gZOmBfheOT23cRSFdw==}
 
-  '@simple-git/argv-parser@3.0.0':
-    resolution: {integrity: sha512-MhLm6/9J7PiVZghJnaJG4tOc+rTotsSINJkjbUqZA7lYmYklOXdk+d0UZ8Pm8WFcMuxafx3oSUIYYYnPY92GTQ==}
+  '@simple-git/argv-parser@3.1.1':
+    resolution: {integrity: sha512-BWmFv6Bl71JTImR8//UzHT+9LMZhP106K+OXjZO34oa6OT4BIHI5tHFw+4peYGhEikcYFIYVVQ7pI/eqVooyUg==}
 
   '@simple-libs/child-process-utils@2.0.0':
     resolution: {integrity: sha512-dvNoRKLijXnD0XoJAz94pbNuB5GQgDr55UhpSPhffDkTT0Cmcqh9jSCOtwfT2d4H6MI9E7c4SgtMuJXZ6F3c6A==}
@@ -2052,12 +2052,12 @@ packages:
       typescript:
         optional: true
 
-  croner@11.0.1:
-    resolution: {integrity: sha512-/fmHcoczPy5cMcmJ6ex7J7LAwb545V1dNmRrdDGP3hwStg/06IYP56YgBySCSdWGDz2PJYQyDukaR8b8R5o2HA==}
+  croner@11.1.0:
+    resolution: {integrity: sha512-M22AqGQpnUb35pzV2lu0VNH4M0DzUrcqzkI71K8u6OtbVmkIWH4Jkb+2jwqi1kAooaNezm5AbErJizspj6k4qw==}
     engines: {node: '>=18.0'}
 
-  cronstrue@3.61.0:
-    resolution: {integrity: sha512-wROgOTlRM+uF3JlWdLt29/YyOuV0F/3jY6rZxvlP7esTZkKTimGcC3D9mChxMqt3wESKyBnMiGPPTpEH8H3wwQ==}
+  cronstrue@3.64.0:
+    resolution: {integrity: sha512-b2X8I645qhrPWt2xiolkUPOMpdaQjl68V+GOwONKf5ufVMHD7mEdW3OerB+qHz8LrJ+vMDx84maxW3bKExduEw==}
     hasBin: true
 
   cross-spawn@7.1.2:
@@ -2639,6 +2639,10 @@ packages:
 
   glob@14.0.7:
     resolution: {integrity: sha512-ob8P0VbyEjcLG2ycNYmzYhZj65kkcN5b7tt5moGhTq3rkXtuU8MB+i0GIzPtLnSHVF2DkK4M+nQRojDvsOGVJw==}
+    engines: {node: 18 || 20 || >=22}
+
+  glob@14.0.8:
+    resolution: {integrity: sha512-w68coPgTFGTQL94gtdcEn5pStLRCySYfa4ixIAjvGPBt5mAsLGc4idY61sWUiy8SO3EfZ10UPzAgcnSikzYh7g==}
     engines: {node: 18 || 20 || >=22}
 
   global-agent@3.0.0:
@@ -3980,8 +3984,8 @@ packages:
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     hasBin: true
 
-  node-html-parser@9.0.10:
-    resolution: {integrity: sha512-P/vamr83CSnn/TpFppqFK2G8pvFvPYQS+eROmXNPtZdi4LV8Ey9la+DsnQCfM//nIXnP9aw9DXHkPqauWjqgUA==}
+  node-html-parser@9.0.15:
+    resolution: {integrity: sha512-iKeexJ+n6H0OcN4+1Q9NRcy6K3PJcOoGD2NeS+4pa40Xoz8iRkrbqd1k7zjnBAN4z8dP4jfk4FvxuuU2FkCScw==}
 
   nopt@10.0.1:
     resolution: {integrity: sha512-df3sBr/6ax9hSGuC3CspvLlbnX8cP5L5nZwXF8cGN8l0zSWR6BvzmQ6jPUKjvo6+/xdpkNvEcucBNUdBeeV13g==}
@@ -4210,6 +4214,10 @@ packages:
 
   p-map@7.1.1:
     resolution: {integrity: sha512-6Lh3jQPLthYujSrlw6ccWXBGZTkoTCz27Hd92g79LH/kjAbgoEu0t442cCCNbegPSJsA0lwDX8z0bcKtkpA32g==}
+    engines: {node: '>=18'}
+
+  p-map@7.1.2:
+    resolution: {integrity: sha512-pwkZBFsy3HUZPeQjWLqYeSxW7tZS+3sCitdRIaEgnib19IJOsZIlNfsKr7yHr9pYpJQTbTkzboRLvngjgjv7ag==}
     engines: {node: '>=18'}
 
   p-memoize@8.0.0:
@@ -4593,8 +4601,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.30.3:
-    resolution: {integrity: sha512-5nTlc4a8gU0Nx7MZQH1anBPXpFOHwgSRkSilxxfM439dUxiTIGzp2lmtCmsppmzcJznP8H7uxBT7jPpXI7EEOQ==}
+  renovate@45.34.0:
+    resolution: {integrity: sha512-g7E55iEFw9Zq5s8h0q3mlhnmjxIHJNOV1IIRM8eB1fElN1D8do2wP1ieiFpKRtOWvhXHBFTlZnoSX9oxTCUaAQ==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -4814,8 +4822,8 @@ packages:
     resolution: {integrity: sha512-iuh+gPf28RkltuJC7W5MRi6XAjTDCAPC/prJUpQoG4vIP3MJZ+GTydVnodXA7pwvTKb2cA0m9OFZW/cdWy/I/w==}
     engines: {node: '>=6'}
 
-  simple-git@4.1.0:
-    resolution: {integrity: sha512-FZJESy4Vxahk4eOadmRsWF5TjhCrfpDP563j8jAMbMEi/phIHPDgzN/tDkRIZ2GyQdLKEeXMPXqA8hhWjAdQZA==}
+  simple-git@4.2.1:
+    resolution: {integrity: sha512-umB87Qpd1nZV81rj5ElISBmhknntFMFEskdCaBdNo8uwNWHNXb/AriYwxv58b57tDAzTjwLml6vZ62ElOu7Ddg==}
 
   skin-tone@2.0.0:
     resolution: {integrity: sha512-kUMbT1oBJCpgrnKoSr0o6wPtvRWT9W9UKvGLwfJYO2WuahZRHOpEyL1ckyMGgMWh0UdpmaoFqKKD29WTomNEGA==}
@@ -5039,8 +5047,8 @@ packages:
     resolution: {integrity: sha512-0QsCa04wk0hddEWM4hSNMtgewhgvFTW+KzMKJzsSIGO2/snEWyaD9s72p9Is8SXHvbd6sxjInzzT39/yxOWTTw==}
     engines: {node: '>=22'}
 
-  tar@8.1.3:
-    resolution: {integrity: sha512-fHIMw03Uyq1N9ZKZhNjz3lEgr/vvZ8FtkVMxkXVSNFnNGZiSeEelLsP3RkVEq8kZbyT7u8schJSKAuMZpyOIEg==}
+  tar@8.1.4:
+    resolution: {integrity: sha512-ECla8hXoVFtWxeDk4vZe7841EcAwLBP+W6YqKHZ95O+GEiyw5xI94UF6fKe4jTg+fa+njyf2iaBLtpn3zzPx/g==}
     engines: {node: '>=22'}
 
   temp-dir@3.0.0:
@@ -6308,13 +6316,13 @@ snapshots:
       conventional-commits-parser: 7.1.3
       picocolors: 1.1.1
 
-  '@containerbase/base@15.1.22(zod@4.6.7)':
+  '@containerbase/base@15.1.23(zod@4.6.7)':
     dependencies:
       semver: 7.8.6
     optionalDependencies:
       zod: 4.6.7
 
-  '@containerbase/base@15.1.23(zod@4.6.7)':
+  '@containerbase/base@15.1.32(zod@4.6.7)':
     dependencies:
       semver: 7.8.6
     optionalDependencies:
@@ -6719,9 +6727,9 @@ snapshots:
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
 
-  '@renovatebot/base-image@14.9.5(zod@4.6.7)':
+  '@renovatebot/base-image@14.12.0(zod@4.6.7)':
     dependencies:
-      '@containerbase/base': 15.1.22(zod@4.6.7)
+      '@containerbase/base': 15.1.32(zod@4.6.7)
     optionalDependencies:
       zod: 4.6.7
 
@@ -6945,7 +6953,7 @@ snapshots:
 
   '@simple-git/args-pathspec@1.0.4': {}
 
-  '@simple-git/argv-parser@3.0.0':
+  '@simple-git/argv-parser@3.1.1':
     dependencies:
       '@simple-git/args-pathspec': 1.0.4
 
@@ -8063,9 +8071,9 @@ snapshots:
       js-yaml: 5.6.0
       parse-json: 5.2.0
 
-  croner@11.0.1: {}
+  croner@11.1.0: {}
 
-  cronstrue@3.61.0: {}
+  cronstrue@3.64.0: {}
 
   cross-spawn@7.1.2:
     dependencies:
@@ -8772,6 +8780,12 @@ snapshots:
       is-glob: 4.0.3
 
   glob@14.0.7:
+    dependencies:
+      minimatch: 11.0.10
+      minipass: 7.1.3
+      path-scurry: 3.0.3
+
+  glob@14.0.8:
     dependencies:
       minimatch: 11.0.10
       minipass: 7.1.3
@@ -10632,7 +10646,7 @@ snapshots:
       which: 7.0.0
     optional: true
 
-  node-html-parser@9.0.10:
+  node-html-parser@9.0.15:
     dependencies:
       css-select: 5.2.2
       entities: 8.1.0
@@ -10795,6 +10809,8 @@ snapshots:
   p-map@6.0.0: {}
 
   p-map@7.1.1: {}
+
+  p-map@7.1.2: {}
 
   p-memoize@8.0.0:
     dependencies:
@@ -11313,7 +11329,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.30.3(supports-color@9.4.0)(typanion@3.14.0):
+  renovate@45.34.0(supports-color@9.4.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1176.0
       '@aws-sdk/client-ec2': 3.1176.0
@@ -11346,7 +11362,7 @@ snapshots:
       '@pnpm/parse-overrides': 1001.0.4
       '@qnighy/marshal': 0.1.3
       '@redis/client': 6.4.0(@opentelemetry/api@1.10.0)
-      '@renovatebot/base-image': 14.9.5(zod@4.6.7)
+      '@renovatebot/base-image': 14.12.0(zod@4.6.7)
       '@renovatebot/detect-tools': 5.0.0
       '@renovatebot/good-enough-parser': 4.0.3
       '@renovatebot/osv-offline': 4.5.13(supports-color@9.4.0)(zod@4.6.7)
@@ -11368,8 +11384,8 @@ snapshots:
       clean-git-ref: 2.0.1
       commander: 15.1.0
       common-tags: 1.8.2
-      croner: 11.0.1
-      cronstrue: 3.61.0
+      croner: 11.1.0
+      cronstrue: 3.64.0
       deepmerge: 4.3.1
       dequal: 2.0.3
       detect-indent: 7.0.2
@@ -11385,7 +11401,7 @@ snapshots:
       fs-extra: 11.4.1
       git-url-parse: 16.1.1
       github-url-from-git: 1.5.0
-      glob: 14.0.7
+      glob: 14.0.8
       global-agent: 3.0.0
       google-auth-library: 11.3.4(supports-color@9.4.0)
       got: 16.2.0
@@ -11406,9 +11422,9 @@ snapshots:
       moo: 0.5.3
       ms: 2.1.3
       neotraverse: 1.0.2
-      node-html-parser: 9.0.10
+      node-html-parser: 9.0.15
       p-all: 5.0.1
-      p-map: 7.1.1
+      p-map: 7.1.2
       p-queue: 10.0.0
       p-throttle: 8.1.1
       parse-link-header: 2.0.0
@@ -11424,11 +11440,11 @@ snapshots:
       semver-stable: 3.0.0
       semver-utils: 1.1.4
       shlex: 3.0.1
-      simple-git: 4.1.0(supports-color@9.4.0)
+      simple-git: 4.2.1(supports-color@9.4.0)
       slugify: 1.6.9
       source-map-support: 0.5.21
       strip-json-comments: 5.1.0
-      tar: 8.1.3
+      tar: 8.1.4
       toml-eslint-parser: 1.0.3
       upath: 3.0.8
       url-join: 6.0.0
@@ -11731,12 +11747,12 @@ snapshots:
       figures: 2.0.0
       pkg-conf: 2.1.0
 
-  simple-git@4.1.0(supports-color@9.4.0):
+  simple-git@4.2.1(supports-color@9.4.0):
     dependencies:
       '@kwsites/file-exists': 1.1.1(supports-color@9.4.0)
       '@kwsites/promise-deferred': 1.1.1
       '@simple-git/args-pathspec': 1.0.4
-      '@simple-git/argv-parser': 3.0.0
+      '@simple-git/argv-parser': 3.1.1
       debug: 4.4.3(supports-color@9.4.0)
     transitivePeerDependencies:
       - supports-color
@@ -11981,7 +11997,7 @@ snapshots:
 
   tar@8.1.0: {}
 
-  tar@8.1.3: {}
+  tar@8.1.4: {}
 
   temp-dir@3.0.0: {}
 
