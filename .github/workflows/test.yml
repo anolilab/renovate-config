@@ -22,6 +22,7 @@ jobs:
         name: "Build & Unit Test: node-26"
 
         runs-on: "ubuntu-latest"
+        timeout-minutes: 15
 
         steps:
             - name: "Harden Runner"

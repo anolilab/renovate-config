@@ -5,37 +5,13 @@ on: # yamllint disable-line rule:truthy
         types:
             - "closed"
 
+permissions: {}
+
 jobs:
     cleanup:
-        runs-on: "ubuntu-latest"
-        steps:
-            - name: "Harden Runner"
-              uses: "step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c" # v2.24.1
-              with:
-                  egress-policy: "audit"
-
-            - name: "Check out code"
-              uses: "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1" # v7.0.1
-              with:
-                  persist-credentials: false
-
-            - name: "Cleanup"
-              run: |
-                  gh extension install actions/gh-actions-cache
-
-                  REPO=${{ github.repository }}
-                  BRANCH="refs/pull/${{ github.event.pull_request.number }}/merge"
-
-                  echo "Fetching list of cache key"
-                  cacheKeysForPR=$(gh actions-cache list -R $REPO -B $BRANCH | cut -f 1 )
-
-                  ## Setting this to not fail the workflow while deleting cache keys.
-                  set +e
-                  echo "Deleting caches..."
-                  for cacheKey in $cacheKeysForPR
-                  do
-                          gh actions-cache delete $cacheKey -R $REPO -B $BRANCH --confirm
-                  done
-                  echo "Done"
-              env:
-                  GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
+        permissions:
+            actions: "write" # to delete the caches of the closed branch
+            contents: "read"
+        uses: "anolilab/workflows/.github/workflows/cleanup-branch-cache.yml@24c7a0fcf8d2b5c679592b083229f6abf2fda0e0" # v26.1.0
+        with:
+            target-repo: "anolilab/renovate-config"
