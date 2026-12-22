@@ -60,7 +60,6 @@
         "@anolilab/textlint-config": "catalog:lint",
         "@commitlint/cli": "catalog:lint",
         "@commitlint/config-conventional": "catalog:lint",
-        "@secretlint/secretlint-rule-preset-recommend": "catalog:lint",
         "audit-ci": "catalog:dev",
         "conventional-changelog-conventionalcommits": "catalog:dev",
         "husky": "catalog:lint",
@@ -73,9 +72,9 @@
         "sort-package-json": "catalog:dev",
         "textlint": "catalog:lint"
     },
-    "packageManager": "pnpm@11.29.1",
+    "packageManager": "pnpm@12.30.1",
     "engines": {
-        "node": ">=20"
+        "node": "^26.15.0"
     },
     "publishConfig": {
         "access": "restricted",
