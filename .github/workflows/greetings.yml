@@ -2,7 +2,11 @@
 
 name: "Greetings"
 
-on: ["pull_request", "issues"] # yamllint disable-line rule:truthy
+on: # yamllint disable-line rule:truthy
+    issues:
+        types: ["opened"]
+    pull_request:
+        types: ["opened"]
 
 permissions:
     contents: "read"
@@ -13,6 +17,7 @@ jobs:
             issues: "write" # for actions/first-interaction to comment on first issue
             pull-requests: "write" # for actions/first-interaction to comment on first PR
         runs-on: "ubuntu-latest"
+        timeout-minutes: 5
 
         steps:
             - name: "Harden Runner"
