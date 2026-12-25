@@ -21,7 +21,7 @@ catalogs:
     lint-staged: ^17.7.1
     prettier: 3.10.3
     secretlint: 15.1.0
-    textlint: 16.1.4
+    textlint: 16.2.0
 minimumReleaseAge: 1440
 trustPolicy: no-downgrade
 trustPolicyIgnoreAfter: 1440
