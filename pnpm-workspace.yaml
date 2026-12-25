@@ -9,7 +9,7 @@ catalogs:
     conventional-changelog-conventionalcommits: 9.3.1
     is-ci: ^4.1.0
     renovate: 45.44.5
-    sort-package-json: 4.2.0
+    sort-package-json: 4.2.1
   lint:
     '@anolilab/commitlint-config': 11.0.0
     '@anolilab/lint-staged-config': ^14.0.0
