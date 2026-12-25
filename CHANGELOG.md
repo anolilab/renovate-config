@@ -1,3 +1,19 @@
+## [27.0.3](https://github.com/anolilab/renovate-config/compare/v27.0.2...v27.0.3) (2026-12-25)
+
+### Bug Fixes
+
+* **deps:** update dependency sort-package-json to v4.2.1 ([#579](https://github.com/anolilab/renovate-config/issues/579)) ([c30b0b4](https://github.com/anolilab/renovate-config/commit/c30b0b4bdafe67e224d4a91e74ee6ef26095f366))
+* **deps:** update dependency taze to v21.4.0 ([#581](https://github.com/anolilab/renovate-config/issues/581)) ([70b870f](https://github.com/anolilab/renovate-config/commit/70b870f3f913d5f1b850289c30f8a66dae45c118))
+* **deps:** update dependency textlint to v16.2.0 ([#582](https://github.com/anolilab/renovate-config/issues/582)) ([5e50b99](https://github.com/anolilab/renovate-config/commit/5e50b99ff379887e15ceed1776526028d23081dc))
+
+### Miscellaneous Chores
+
+* **deps:** update dependencies, clear audit findings and move to Node 26 ([#575](https://github.com/anolilab/renovate-config/issues/575)) ([ece4704](https://github.com/anolilab/renovate-config/commit/ece4704cf0eb8da5b268bde1d475f08c3cf24e74))
+
+### Continuous Integration
+
+* stop housekeeping bots from blocking releases ([#578](https://github.com/anolilab/renovate-config/issues/578)) ([f4d2460](https://github.com/anolilab/renovate-config/commit/f4d2460a02068de17dac93cc69360b0f285593bb))
+
 ## [27.0.2](https://github.com/anolilab/renovate-config/compare/v27.0.1...v27.0.2) (2026-12-15)
 
 ### Bug Fixes
