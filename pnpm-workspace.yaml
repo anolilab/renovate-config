@@ -3,7 +3,7 @@ catalogs:
     '@anolilab/semantic-release-preset': ^13.4.43
     pncat: ^0.15.0
     semantic-release: ^26.0.3
-    taze: 21.3.0
+    taze: 21.4.0
   dev:
     audit-ci: ^8.1.0
     conventional-changelog-conventionalcommits: 9.3.1
