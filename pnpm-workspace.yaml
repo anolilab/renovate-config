@@ -1,6 +1,6 @@
 catalogs:
   cli:
-    '@anolilab/semantic-release-preset': ^13.4.43
+    '@anolilab/semantic-release-preset': ^13.4.44
     pncat: ^0.15.0
     semantic-release: ^26.0.3
     taze: 21.4.0
