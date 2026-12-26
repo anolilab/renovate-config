@@ -1,3 +1,9 @@
+## [27.0.4](https://github.com/anolilab/renovate-config/compare/v27.0.3...v27.0.4) (2026-12-26)
+
+### Bug Fixes
+
+* **deps:** update dependency @anolilab/semantic-release-preset to ^13.4.44 ([#583](https://github.com/anolilab/renovate-config/issues/583)) ([8aab329](https://github.com/anolilab/renovate-config/commit/8aab329e224103e96c6206b6df3f1ed35f0c30fd))
+
 ## [27.0.3](https://github.com/anolilab/renovate-config/compare/v27.0.2...v27.0.3) (2026-12-25)
 
 ### Bug Fixes
