@@ -1,3 +1,9 @@
+## [27.0.5](https://github.com/anolilab/renovate-config/compare/v27.0.4...v27.0.5) (2026-12-27)
+
+### Bug Fixes
+
+* **deps:** update anolilab ([#584](https://github.com/anolilab/renovate-config/issues/584)) ([9b5f548](https://github.com/anolilab/renovate-config/commit/9b5f548a37e7246d61b69bd09cab17db0f1db69a))
+
 ## [27.0.4](https://github.com/anolilab/renovate-config/compare/v27.0.3...v27.0.4) (2026-12-26)
 
 ### Bug Fixes
