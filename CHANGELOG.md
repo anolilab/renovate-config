@@ -1,3 +1,21 @@
+## [27.0.6](https://github.com/anolilab/renovate-config/compare/v27.0.5...v27.0.6) (2026-12-28)
+
+### Bug Fixes
+
+* **deps:** update anolilab/workflows action to v26.1.1 ([#572](https://github.com/anolilab/renovate-config/issues/572)) ([5430753](https://github.com/anolilab/renovate-config/commit/5430753298504426991fd42dcf8730a3a0ca9906))
+* **deps:** update dependency renovate to v45.53.0 ([#580](https://github.com/anolilab/renovate-config/issues/580)) ([03ed8b5](https://github.com/anolilab/renovate-config/commit/03ed8b5575245d0dde27faf10ddc087e9c4b3119))
+* **deps:** update dependency secretlint to v15.2.0 ([#589](https://github.com/anolilab/renovate-config/issues/589)) ([408ea7a](https://github.com/anolilab/renovate-config/commit/408ea7a97e95848364129caa4208ccc026a27807))
+* **deps:** update dependency textlint to v16.2.1 ([#588](https://github.com/anolilab/renovate-config/issues/588)) ([54659c7](https://github.com/anolilab/renovate-config/commit/54659c708bbcd6fcc0a8b7dbdc1fe24a6d4aea52))
+* **deps:** update pnpm to v12.31.0 ([#590](https://github.com/anolilab/renovate-config/issues/590)) ([e95a110](https://github.com/anolilab/renovate-config/commit/e95a11070d5e406d5c0c6d9b7150b62c71b9e042))
+
+### Miscellaneous Chores
+
+* **deps:** lock file maintenance ([#586](https://github.com/anolilab/renovate-config/issues/586)) ([5ac4db6](https://github.com/anolilab/renovate-config/commit/5ac4db68f76c3d3170f2660dd9b57c19aad8a323))
+
+### Continuous Integration
+
+* **deps:** replace jdx/jactionlint action with jdx/arbitre ([#587](https://github.com/anolilab/renovate-config/issues/587)) ([8dbb100](https://github.com/anolilab/renovate-config/commit/8dbb1008d5e3e29e83f5668244508ce5cc77817e))
+
 ## [27.0.5](https://github.com/anolilab/renovate-config/compare/v27.0.4...v27.0.5) (2026-12-27)
 
 ### Bug Fixes
