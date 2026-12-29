@@ -191,7 +191,7 @@ catalogs:
       version: 26.0.3
   dev:
     audit-ci:
-      specifier: ^8.1.0
+      specifier: ^8.1.1
       version: 8.1.1
     conventional-changelog-conventionalcommits:
       specifier: 9.3.1
