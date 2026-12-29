@@ -1,3 +1,11 @@
+## [27.0.7](https://github.com/anolilab/renovate-config/compare/v27.0.6...v27.0.7) (2026-12-29)
+
+### Bug Fixes
+
+* **deps:** update dependency audit-ci to ^8.1.1 ([#591](https://github.com/anolilab/renovate-config/issues/591)) ([f88241c](https://github.com/anolilab/renovate-config/commit/f88241c5f85dbdbaffae0cd9ba5cbd962ae5e353))
+* **deps:** update dependency renovate to v45.54.5 ([#593](https://github.com/anolilab/renovate-config/issues/593)) ([ef7b89e](https://github.com/anolilab/renovate-config/commit/ef7b89e9b79e8a5f866c21415ec098d77d36ee50))
+* **deps:** update dependency textlint to v16.2.2 ([#592](https://github.com/anolilab/renovate-config/issues/592)) ([450b66d](https://github.com/anolilab/renovate-config/commit/450b66d5a073488ca4db8d7fd177716f6e574dcb))
+
 ## [27.0.6](https://github.com/anolilab/renovate-config/compare/v27.0.5...v27.0.6) (2026-12-28)
 
 ### Bug Fixes
