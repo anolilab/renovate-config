@@ -20,7 +20,7 @@ catalogs:
     husky: ^9.1.7
     lint-staged: ^17.7.1
     prettier: 3.10.3
-    secretlint: 15.2.0
+    secretlint: 15.5.0
     textlint: 16.2.2
 minimumReleaseAge: 1440
 trustPolicy: no-downgrade
