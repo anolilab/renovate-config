@@ -200,8 +200,8 @@ catalogs:
       specifier: ^4.1.0
       version: 4.1.0
     renovate:
-      specifier: 45.54.5
-      version: 45.54.5
+      specifier: 45.57.3
+      version: 45.57.3
     sort-package-json:
       specifier: 4.2.1
       version: 4.2.1
@@ -296,7 +296,7 @@ importers:
         version: 3.10.3
       renovate:
         specifier: catalog:dev
-        version: 45.54.5(supports-color@9.4.0)(typanion@3.14.0)
+        version: 45.57.3(supports-color@9.4.0)(typanion@3.14.0)
       secretlint:
         specifier: catalog:lint
         version: 15.2.0(supports-color@9.4.0)
@@ -621,8 +621,8 @@ packages:
     resolution: {integrity: sha512-3tg5Ea8vNvA1a1oBoyTcRXNJwVWZec9LBxud8XYmljNeYtya2ZToaGUyFlAfctiHIHDmf1Ijq5F8zXmnEY9r2w==}
     engines: {node: '>=22.12.0'}
 
-  '@containerbase/base@15.1.61':
-    resolution: {integrity: sha512-7Dy3bFvjQy6VxTKzr3GzsFI3ZI+1dIkZ0I59M1T0G8KHUWbnB5Ex5sWLylhey++neQJjpW7yp2n6ysu843F6YA==}
+  '@containerbase/base@15.1.62':
+    resolution: {integrity: sha512-FXfqosv54KTgYbcTGKK2iZmiTxzmpuVm2HWxUeno1yex8Fm0SYCD5Rd4KLP2qd1uAXyOvqAK3ySXhPXkXyQVyQ==}
     engines: {node: '>=24.10.0'}
     peerDependencies:
       zod: ^4.0.0
@@ -630,8 +630,8 @@ packages:
       zod:
         optional: true
 
-  '@containerbase/base@15.1.62':
-    resolution: {integrity: sha512-FXfqosv54KTgYbcTGKK2iZmiTxzmpuVm2HWxUeno1yex8Fm0SYCD5Rd4KLP2qd1uAXyOvqAK3ySXhPXkXyQVyQ==}
+  '@containerbase/base@15.1.63':
+    resolution: {integrity: sha512-wOjylq4hIcrp5NWa2CN4ir7cDFG0br5tjryIoxXcL1C5phW2CYjdaanRxgwz3TXQ1iXMmEi18xz0oCferQKzpw==}
     engines: {node: '>=24.10.0'}
     peerDependencies:
       zod: ^4.0.0
@@ -1030,8 +1030,8 @@ packages:
       '@opentelemetry/api':
         optional: true
 
-  '@renovatebot/base-image@14.23.3':
-    resolution: {integrity: sha512-43zzL9CultXqLjt264ybZVTXiAsCLM3Ft96HUJPDJh0XojBhdgd2a6/Nto3x+slOgKAsE6LS+WGNC1x1wyjrgg==}
+  '@renovatebot/base-image@14.24.3':
+    resolution: {integrity: sha512-VHYyCVXopN2J91YMpBTYvFrmezJ073MtPqteLDjHsT3UY9NcOa1MThny5+iMlezpfWLF2GfJQoS/CzZOP1vU+w==}
     engines: {node: '>=24.10.0'}
     peerDependencies:
       zod: ^4.0.0
@@ -3461,8 +3461,8 @@ packages:
   map-stream@0.1.0:
     resolution: {integrity: sha512-CkYQrPYZfWnu/DAmVCpTSX/xHpKZ80eKh2lAkyA6AJTef6bW+6JpbQZN5rofum7da+SyN1bi5ctTm+lTfcCW3g==}
 
-  markdown-it@15.1.1:
-    resolution: {integrity: sha512-WFl3qzM6UE+l16RsKrMG36JkOZKNiKWqnhDvw5ImDyMyqsxYET5IZa8sl1q2I3kal99j+9MKi8xmvIaQ4DG2xg==}
+  markdown-it@15.2.0:
+    resolution: {integrity: sha512-VNZbudCJJe79woBxhGjMtsUuJ3tyh+G7hG0HQRv5QpXx0CgoprqUuGsgeFPF5SjDe1IREN5OchFqx9YWVLk3NQ==}
     hasBin: true
 
   markdown-table@2.0.0:
@@ -3891,8 +3891,8 @@ packages:
   minimalistic-assert@1.0.1:
     resolution: {integrity: sha512-UtJcAD4yEaGtjPezWuO9wC4nwUnVH/8/Im3yEHQP4b67cXlD/Qr9hdITCU1xDbSEXg2XKNaP8jsReV7vQd00/A==}
 
-  minimatch@11.0.19:
-    resolution: {integrity: sha512-k74Kq8GIMPEh/ygepGxIYNv/AMT1lf98ckFRB9HnSAkGdEjyXih2Y+kb/jGLU8myZtadZa2ldDunKROH4rEn6Q==}
+  minimatch@11.0.21:
+    resolution: {integrity: sha512-MhIDAXkYLC3dd86HJ0tXjjwa1f0KqNG9God8K4clEF1RoSPN2ewMH9qbglXX2r/ik/S1ihBgFUWYVre2jwTpVg==}
     engines: {node: 20 || >=22}
 
   minimatch@11.0.28:
@@ -4626,8 +4626,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.54.5:
-    resolution: {integrity: sha512-dq8cIf53xnfJy4Uh2YdM4FAL6FFO2eQbJNAQ2w0jkdTiHXvjZW+RquqPHCzOXMrlCX2qy1Hmg16ldrpHdqgOUg==}
+  renovate@45.57.3:
+    resolution: {integrity: sha512-nOFNdfdTYlFM14sCU6Csk/QdaFjIhOcrKKAl9K/bsUC+LDyIn8fWYUmNk0IQxLgFccXyNks2fKQSR92k1YklKA==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -5033,8 +5033,8 @@ packages:
     resolution: {integrity: sha512-yEFYrVhod+hdNyx7g5Bnkkb0G6si8HJurOoOEgC8B/O0uXLHlaey/65KRv6cuWBNhBgHKAROVpc7QyYqE5gFng==}
     engines: {node: '>=20'}
 
-  tar@8.1.10:
-    resolution: {integrity: sha512-2IlAw0dLp0+kNuJYBrd8mqvIWu7TBJUY3+C0iJW2FvjIKGlzxwVVGN37xrdjvMzCmwxBgDSSYUjJa5LvAvw5Cg==}
+  tar@8.1.12:
+    resolution: {integrity: sha512-4XjYPYgLAbjmPxcXv/3CNUO3aNJ17yVhYGbGLlI7ZUnT9BU8Jy24Vs1+6IhLzx3DGPdTom1SNkuvvXblX4CH2w==}
     engines: {node: '>=22'}
 
   temp-dir@3.0.0:
@@ -6209,13 +6209,13 @@ snapshots:
       conventional-commits-parser: 7.1.6
       picocolors: 1.1.1
 
-  '@containerbase/base@15.1.61(zod@4.6.7)':
+  '@containerbase/base@15.1.62(zod@4.6.7)':
     dependencies:
       semver: 7.8.6
     optionalDependencies:
       zod: 4.6.7
 
-  '@containerbase/base@15.1.62(zod@4.6.7)':
+  '@containerbase/base@15.1.63(zod@4.6.7)':
     dependencies:
       semver: 7.8.6
     optionalDependencies:
@@ -6628,9 +6628,9 @@ snapshots:
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
 
-  '@renovatebot/base-image@14.23.3(zod@4.6.7)':
+  '@renovatebot/base-image@14.24.3(zod@4.6.7)':
     dependencies:
-      '@containerbase/base': 15.1.61(zod@4.6.7)
+      '@containerbase/base': 15.1.63(zod@4.6.7)
     optionalDependencies:
       zod: 4.6.7
 
@@ -7453,7 +7453,7 @@ snapshots:
       p-limit: 2.3.0
       semver: 7.8.6
       strip-ansi: 6.0.1
-      tar: 8.1.10
+      tar: 8.1.12
       tinylogic: 2.0.0
       treeify: 1.1.0
       tslib: 2.9.1
@@ -8214,7 +8214,7 @@ snapshots:
     dependencies:
       '@one-ini/wasm': 0.2.3
       commander: 15.1.0
-      minimatch: 11.0.19
+      minimatch: 11.0.21
       verkit: 0.5.0
 
   email-addresses@5.0.0: {}
@@ -8699,7 +8699,7 @@ snapshots:
 
   glob@14.0.9:
     dependencies:
-      minimatch: 11.0.19
+      minimatch: 11.0.21
       minipass: 7.1.3
       path-scurry: 3.0.3
 
@@ -9461,7 +9461,7 @@ snapshots:
 
   map-stream@0.1.0: {}
 
-  markdown-it@15.1.1:
+  markdown-it@15.2.0:
     dependencies:
       argparse: 3.0.5
       entities: 8.1.0
@@ -10400,7 +10400,7 @@ snapshots:
 
   minimalistic-assert@1.0.1: {}
 
-  minimatch@11.0.19:
+  minimatch@11.0.21:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.13
       brace-expansion: 5.1.6
@@ -10526,7 +10526,7 @@ snapshots:
       nopt: 10.0.1
       proc-log: 7.0.0
       semver: 7.8.6
-      tar: 8.1.10
+      tar: 8.1.12
       tinyglobby: 0.2.17
       undici: 8.14.1
       which: 7.0.0
@@ -11221,7 +11221,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.54.5(supports-color@9.4.0)(typanion@3.14.0):
+  renovate@45.57.3(supports-color@9.4.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1176.0
       '@aws-sdk/client-ec2': 3.1176.0
@@ -11254,7 +11254,7 @@ snapshots:
       '@pnpm/parse-overrides': 1001.0.4
       '@qnighy/marshal': 0.1.3
       '@redis/client': 6.4.0(@opentelemetry/api@1.10.0)
-      '@renovatebot/base-image': 14.23.3(zod@4.6.7)
+      '@renovatebot/base-image': 14.24.3(zod@4.6.7)
       '@renovatebot/detect-tools': 5.0.0
       '@renovatebot/good-enough-parser': 4.0.4
       '@renovatebot/osv-offline': 4.5.13(supports-color@9.4.0)(zod@4.6.7)
@@ -11308,9 +11308,9 @@ snapshots:
       jsonc-weaver: 0.3.1
       klona: 2.0.6
       luxon: 3.7.2
-      markdown-it: 15.1.1
+      markdown-it: 15.2.0
       markdown-table: 3.1.0
-      minimatch: 11.0.19
+      minimatch: 11.0.21
       moo: 0.5.3
       ms: 2.1.3
       neotraverse: 1.0.2
@@ -11336,7 +11336,7 @@ snapshots:
       slugify: 1.6.9
       source-map-support: 0.5.21
       strip-json-comments: 5.1.0
-      tar: 8.1.10
+      tar: 8.1.12
       toml-eslint-parser: 1.0.3
       upath: 3.0.8
       url-join: 6.0.1
@@ -11832,7 +11832,7 @@ snapshots:
 
   tagged-tag@1.0.0: {}
 
-  tar@8.1.10: {}
+  tar@8.1.12: {}
 
   temp-dir@3.0.0: {}
 
